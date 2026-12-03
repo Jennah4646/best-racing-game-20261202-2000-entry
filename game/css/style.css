@@ -1,0 +1,29 @@
+/* ROVING FLAG GP — page chrome around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c1220; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #5da24a;
+  cursor: pointer;
+}
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #94a3b8;
+  background: #111a2c;
+}
+#help b { color: #f8fafc; }
